@@ -1,0 +1,50 @@
+* {
+    margin-left: 20px;
+    margin-right: 20px;
+    color: white;
+}
+
+#wrapper {
+    width: 60%;
+    text-align: justify;
+    background-color: gray;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+nav {
+    float: right;
+}
+
+header {
+    text-align: center;
+    background-color: darkslategray;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: darkslategray;
+    margin: auto;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+a:link {
+background-color: black;
+text-decoration: none;
+padding: 1px;
+}
+a:visited {
+background-color: black;
+}
+a:hover {
+background-color:
+darkgreen;
+}
+a:active {
+background-color:
+darkblue;
+}
